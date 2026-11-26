@@ -1,5 +1,5 @@
 /* Manguito sin internet: guarda la app y las letras para abrirla aunque no haya señal. */
-var VERSION = 'manguito-2026-11-26a';
+var VERSION = 'manguito-2026-11-26b';
 var BASICO = ['./', 'index.html', 'manifest.webmanifest', 'icono-180.png', 'icono-192.png', 'icono-512.png'];
 
 self.addEventListener('install', function (ev) {
